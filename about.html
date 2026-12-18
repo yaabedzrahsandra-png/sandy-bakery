@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Sandy Bakery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Sandy Bakery</h2>
+
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about">
+            <h1>About Sandy Bakery</h1>
+            <p>
+                Sandy Bakery is dedicated to providing fresh,
+                delicious and high-quality baked products.
+                We believe every occasion deserves something sweet.
+            </p>
+        </section>
+
+        <section class="contact">
+            <h2>Contact Us</h2>
+
+            <form id="contactForm">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" required minlength="10"></textarea>
+
+                <button type="submit">Send Message</button>
+                <p id="feedback" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sandy Bakery. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
